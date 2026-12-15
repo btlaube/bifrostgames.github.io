@@ -24,7 +24,7 @@
 :root {
     /* Background Colors */
     --bgColor: #2A004E; /* Deep Purple - Main Background */
-    --bgColor2: rgba(42, 0, 78, 0.85); /* Transparent Overlay with Deep Purple */
+    --bgColor2: rgba(2, 1, 2, 0.85); /* Transparent Overlay with Deep Purple */
     --panelColor: #500073; /* Bright Purple - Panel Background */
     --panelColor2: #9C2F0E; /* Rich Orange-Red - Secondary Panel Background */
 
@@ -430,13 +430,13 @@ footer {
 .sticky-nav {
     position: sticky;
     top: 0;
-    background-color: var(--darkPurple2);
-    border-bottom: 2px solid var(--primaryAccent);
+    /* background-color: var(--darkPurple2); */
+    /* border-bottom: 2px solid var(--primaryAccent); */
     z-index: 1000;
-    width: 100%;
+    /* width: 100%; */
     /* max-width: 1200px; */
-    margin: 0 auto;
-    padding: 20px 0 20px 0;
+    /* margin: 0 auto; */
+    /* padding: 20px 0 20px 0; */
 }
 
 .sticky-nav ul {
